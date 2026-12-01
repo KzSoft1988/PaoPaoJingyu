@@ -1,0 +1,71 @@
+name: bubble_whale
+description: "泡泡鲸鱼 · 备忘录与心情歌单 —— 低打扰、陪伴感的本地隐私 App"
+publish_to: 'none'
+version: 6.8.0+68
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 状态管理
+  provider: ^6.1.5+1
+
+  # 本地数据库
+  sqflite: ^2.4.6
+  path: ^1.9.1
+
+  # 定时提醒
+  flutter_local_notifications: 23.0.3
+  timezone: ^0.11.2
+
+  # 安全存储与密码派生
+  flutter_secure_storage: ^11.2.0
+  pointycastle: ^4.0.0
+
+  # AI (DeepSeek OpenAI 兼容)
+  dio: ^5.11.1
+
+  # 截图 OCR
+  google_mlkit_text_recognition: 0.15.1
+  google_mlkit_commons: 0.11.0
+  clipboard_image_picker: ^0.1.0
+  path_provider: ^2.1.5
+  image_picker: ^1.2.0
+
+  # 权限引导
+  permission_handler: ^13.0.2
+  url_launcher: ^6.3.2
+
+  # 工具
+  intl: ^0.20.3
+  uuid: ^4.6.0
+
+  # 应用版本信息
+  package_info_plus: ^10.2.2
+  shared_preferences: ^2.5.6
+  speech_to_text: ^7.5.0
+  audioplayers: ^6.8.1
+  file_picker: ^13.4.1
+  audio_metadata_reader: ^1.8.1
+  record: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sprites/
+    - assets/images/
+    - assets/audio/
+
+# 锁定不含 jni 的 Android 实现，规避 AGP 9.1.1 的 CMake JSON 转义 bug
+dependency_overrides:
+  path_provider_android: 2.2.23
+  shared_preferences_android: 2.4.28
