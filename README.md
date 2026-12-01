@@ -74,5 +74,5 @@ Download the prebuilt `bubble-whale-v6.8.apk` from the [Releases page](https://g
 
 ## 联系 / Contact
 
-如果需要开发新功能，或者其他的，欢迎私信联系。
-If you need new features developed, or anything else, feel free to contact me privately.
+如果需要开发新功能，或者其他的，欢迎私信联系。如果对你的生活有点用，请作者喝杯奶茶也是可以的。
+If you need new features developed, or anything else, feel free to contact me privately. If it’s somewhat useful to your life, you’re welcome to buy the author a cup of milk tea!
