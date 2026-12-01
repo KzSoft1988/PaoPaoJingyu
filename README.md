@@ -59,8 +59,8 @@ Release 构建使用你自己的签名：把 keystore 放到 `android/`，并在
 The APK output is in `build/app/outputs/flutter-apk/`; the arm64 build is ready to install.
 For release signing, place your own keystore under `android/` and configure `android/key.properties` (ignored by git, never committed).
 
-预编译安装包见 [`apk/`](apk/) 目录。
-A prebuilt APK is available in the [`apk/`](apk/) folder.
+预编译安装包请到 [Releases 页面](https://github.com/KzSoft1988/PaoPaoJingyu/releases/tag/v6.8) 下载 `bubble-whale-v6.8.apk`。
+Download the prebuilt `bubble-whale-v6.8.apk` from the [Releases page](https://github.com/KzSoft1988/PaoPaoJingyu/releases/tag/v6.8).
 
 ---
 
